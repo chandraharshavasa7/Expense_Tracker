@@ -1,0 +1,5 @@
+{
+  "name": "Expense Tracker Pro",
+  "description": "A professional expense tracker application to manage your finances, set monthly spending limits, and receive alerts. All values are in Indian Rupees (₹).",
+  "requestFramePermissions": []
+}
